@@ -1,4 +1,7 @@
 // News image entry for make.fun news-image-20261204 (Node 22, stdlib only).
+// v2 (2026-12-04 evening): front page rebuilt from the full day's news —
+// Papua riots, González returns to Venezuela, Kyiv Day of Mourning,
+// Huang on smuggled Nvidia chips — replacing the v1 overnight set.
 // The program writes the newspaper front page beside it to /output/entry.png,
 // copying the file byte for byte, so repeated runs produce identical output.
 //
