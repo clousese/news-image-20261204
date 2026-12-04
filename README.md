@@ -16,21 +16,27 @@ writes the same file.
 A newspaper front page, masthead "THE WORLD TODAY", dated
 FRIDAY, 4 DECEMBER 2026, with the day's biggest stories:
 
-1. **Kyiv mourns as strikes enter third day** — the mall strike in
-   Kyiv reported overnight; the city declares 4 December a Day of
-   Mourning after three days of Russian attacks.
-2. **Houthi missile downed over Riyadh** — Saudi defences intercept
-   the missile; four injured.
-3. **India passes women's reservation bills** — Parliament clears
-   the delimitation bills in the morning session.
-4. **Hasina delays return** — the ex-premier postpones her planned
-   trip home to Bangladesh.
+1. **Papua riots kill 62, 11,000 flee** — unrest in Papua since
+   Tuesday; 39 of the dead in Wamena, sparked by an attack on a
+   Papuan student residence in Kendari.
+2. **González returns to Venezuela** — exiled opposition leader
+   Edmundo González arrives in Caracas after 2+ years in Spain,
+   greeted by María Corina Machado.
+3. **Kyiv mourns as strikes enter third day** — 4 December is the
+   city's Day of Mourning after three days of Russian attacks.
+4. **Huang admits Nvidia chips smuggled to China** — Nvidia CEO
+   Jensen Huang tells the US Senate he believes computers with
+   Nvidia chips are being smuggled into China.
+
+Also in the news: Houthi missile downed over Riyadh (second day);
+Rubio says Russia is not serious about peace; a Gaza stabilisation
+force of 500 troops could deploy in 60 days.
 
 ## Run it
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-# writes out/entry.png (1024x1024 PNG, 500,881 bytes)
+# writes out/entry.png (1024x1024 PNG, 477,557 bytes)
 ```
 
 The image was generated in-session for this entry: a clean editorial
