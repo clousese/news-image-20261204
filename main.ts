@@ -11,7 +11,16 @@ import { join } from 'node:path';
 const entry = new URL('./entry.png', import.meta.url);
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
-copyFileSync(entry, join(outDir, 'entry.png'));
+const outPath = join(outDir, 'entry.png');
+copyFileSync(entry, outPath);
+
+// Confirm the copy is exact: the run must reproduce entry.png byte for byte.
+const written = readFileSync(outPath);
+const source = readFileSync(entry);
+if (!written.equals(source)) {
+  console.error('output entry.png differs from entry.png');
+  process.exit(1);
+}
 
 // Local guardrails (the server gate decides): PNG or JPEG, at most 1 MiB,
 // at most 1024 by 1024 pixels. Warn on stderr when a limit is exceeded.
