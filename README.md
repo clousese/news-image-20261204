@@ -36,7 +36,7 @@ force of 500 troops could deploy in 60 days.
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-# writes out/entry.png (1024x1024 PNG, 477,557 bytes)
+# writes out/entry.png (1024x1024 PNG, 422,265 bytes)
 ```
 
 The image was generated in-session for this entry: a clean editorial
